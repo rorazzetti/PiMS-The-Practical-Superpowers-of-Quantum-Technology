@@ -1,0 +1,236 @@
+% --- UNIVERSAL PREAMBLE BLOCK ---
+\documentclass[10pt, a4paper]{article}
+\usepackage[top=2cm, bottom=2.5cm, left=1.5cm, right=1.5cm]{geometry}
+
+\usepackage[english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{english}
+
+% Required for 3-column layout and non-floating figures
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{xurl} 
+
+% --- CITATION SETUP ---
+\usepackage[authoryear]{natbib}
+\setcitestyle{authoryear,open={[},close={]}} 
+
+% Adjusting column separation to match magazine style
+\setlength{\columnsep}{0.6cm}
+
+% Customising section styles for a magazine look
+\usepackage{titlesec}
+\titleformat{\section}{\bfseries\bold}{}{0em}{}
+
+% Hyperref must be last
+\usepackage[colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue]{hyperref}
+\urlstyle{same} 
+
+\begin{document}
+
+% --- MAGAZINE HEADER ---
+\noindent
+\textbf{\large UNIVERSITY OF SHEFFIELD} \hfill \textbf{6 of March 2026} \\
+\textbf{School of Mathematical and Physical Sciences} 
+\vspace{0.2cm}
+\hrule height 1pt
+\vspace{0.8cm}
+
+% --- TOP SECTION ---
+\noindent{\Huge \textbf{Your Future, Quantised}}
+\newline
+{\huge \textbf{The Practical Superpowers of Quantum Mechanics}}\\[0.2cm]
+
+\noindent
+\begin{minipage}[t]{0.40\textwidth}
+    \vspace{0pt} 
+    \noindent
+    {\normalsize \textbf{H. Russin, R. Razzetti, S. Walters, O. Burch, B. Sandilands}}\\[0.4cm]
+    \noindent
+    \large \textit{It is a travesty to think that in the distant future, humanity may be left with nothing new to discover. The Kardashev scale (proposed by Nikolai Kardashev in 1964) predicts that different civilisations can be separated into three tiers \citep{kardashev1964}. The highest tier, a Type III civilisation, can utilise all available resources in its galaxy. We haven't even reached Type I yet. A Type I civilisation can utilise all available resources from their planet. This is promising for us: it creates the prospects for our development under Kardashev’s model, and means we are not yet even in a position to consider this hypothetical boundary.}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.58\textwidth}
+    \vspace{0pt} 
+    \includegraphics[width=\linewidth]{Spatially-Resolved-ODMR.jpg}
+    \captionof{figure}{A graphical illustration of a spatially resolved optically detected magnetic resonance (ODMR) system for imaging magnetic fields. \newline Credit: Exciton Science}
+    \label{fig:main_feature}
+\end{minipage}
+
+\vspace{0.8cm} 
+
+% --- 3-COLUMN BODY ---
+\begin{multicols}{3}
+\noindent
+Instead, we can turn our attention to how we can securely develop into a Type I civilisation. The United Nations (UN) has developed 17 core standards precisely for this purpose, the Sustainable Development Goals (SDGs). These vary in subject matter, and this article will focus on the few that resonate the most with our motif – what can quantum technology achieve for humanity? 
+
+This will be discussed through developments made in quantum technology, technology with an inherent dependence on the foundational framework of quantum mechanics, and how they apply to accessibility, the environment, global security, and finally, the future. A quick conclusion to this discussion would point towards many of these SDGs being met. Advancements in Optically Pumped Magnetometers stand to improve neuroimaging \citep{fairbairn2025} and, as such, contribute to good health and well-being. Quantum accelerometers \citep{bongs2019} will pave the way to sustainable cities due to their incredibly precise measurements of seismic waves. Quantum Key distribution will render eavesdropping over the internet impossible, developing peace, justice and strong institutions. Future developments to Quantum Air Monitoring \citep{dutta2025} will improve the detection of pollutants in the atmosphere, helping to monitor climate change. These are just a few examples of the applications of quantum technology to the UN’s SDGs, but they show how powerful and important investment in this technology is for the future. 
+
+The majority of this article is dedicated to evaluating the extent to which quantum technology is irrefutably needed in sustainably developing every country and culture equally. This will be achieved by breaking down each of the four topics listed before, discussing how each contributes in its own right. We can kickstart this discussion by posing a question: What are the most limiting aspects of quantum technology? We can answer this by considering the Environmental, Political, Societal, Economic, Technological, and Legal aspects. On top of this, we will also discuss ethical considerations of investing in this technology. 
+
+\section*{Greener Horizons}
+The potential of quantum technology to change and better our world is limitless. Why not utilise it to tackle the single greatest threat to our future: Climate change. A considerable argument surrounds quantum technology – Doesn’t it take a massive amount of energy to run quantum computers? How can we justify the environmental and financial costs of this? 
+
+Quantum computers have the potential to reduce the amount of energy we use in a multitude of systems. For example, machine learning algorithms that are being incorporated into our everyday lives are an incredible energy drain, requiring new power plants to be built specifically for these data centres to run. Quantum machine learning (QML) has been proven to train and run algorithms orders of magnitude faster than classical algorithms \citep{leclerc2023}. 
+
+In the ``fallen angel'' experiment, 50 qubits were used to train the ML algorithm in 50 minutes, whereas it took over 3 hours for the classical algorithm to train while running on a supercomputer. Combined with the fact that the energy required to run machine learning algorithms on classical supercomputers can be up to 1000 times more than for quantum computers \citep{cerezo2023}, the massive advantage of QML for a positive environmental effect is demonstrated. As of the date of publication, the largest quantum computers from Caltech reported 6100 qubits in operation, which could exponentially decrease the training time, and therefore, the energy requirements of these QML models. 
+
+Quantum technology also revolutionises how we gather environmental data; quantum sensors can monitor much smaller changes than classical sensors. Quantum photonics can replace large-scale optical systems in environmental monitoring. Exploiting what was once considered a major constraint in quantum systems – their unstable nature and extreme sensitivity to the environment \citep{hecht2025} – these sensors can track temperature, position, pressure, air quality, and more to unprecedented degrees of precision and accuracy. The quantum devices are small and energy-efficient, which reduces the carbon footprint compared to bulk optical systems. 
+
+A quantum accelerometer is a sensor with a multitude of practical applications. They improve on classical positioning systems, which depend on the stability of inertial navigation systems (INS) supported by global positioning systems (GPS). The accuracy of an INS is limited by the sensitivity and consistency of its sensors – gyroscopes and accelerometers – and the knowledge of the gravitational field at that point. The high sensitivity of quantum accelerometers allows for incredibly precise measurements through ``seismic inverse'' models, precise enough to track seismic waves, pressure influxes, and eruptions, and give early warnings that have the potential to save millions of lives from natural disasters.
+ 
+However, the same quantum advantage that can be so beneficial can also come with ethical dilemmas; oil and undersea trawling companies can use seismic inverse models to map the precise sea floor, where they could find oil deposits or rare earth minerals. The extraction of these resources would be devastating for the surrounding wildlife and create more reliance on finite resources. 
+
+Quantum computers aren’t all that they seem, while specialised sensors and quantum machines can use significantly less power than classical methods, general quantum supercomputers, like the one proposed at the Lawrence Livermore National Laboratory \citep{savoie2022}, use ten times more energy than the world's fastest supercomputer, El Capitan. This highlights the importance of quantum computing as a tool to solve specific problems, not to be the be-all-end-all for our computational issues, or replace current computers entirely. With regulations and policies put into place to manage the misuse of extremely precise quantum sensors and restrict the use of general quantum computers, quantum technology will allow us to understand and take care of our world like never before.
+
+\section*{Accessibile Healthcare}
+When considering the future of medical diagnostics, the physical environment of healthcare is often a significant barrier to achieving the United Nations' vision for global good health and well-being. Traditional brain scanning technologies, such as MRI or conventional magnetoencephalography (MEG) machines, require patients to lie perfectly still or even be restrained inside claustrophobic chambers. For many individuals – particularly paediatric patients, or those with movement disorders like Parkinson’s disease \citep{tait2025} – enduring this environment is not just distressing; it is often physically impossible. Quantum technology is offering a transformative alternative that promises to revolutionise healthcare accessibility.
+
+Conventional MEG machines already make use of quantum technology in the form of superconducting quantum interference devices (SQUIDs) to measure faint electrical signals in the brain. The brain contains billions of neurons that each fire tiny electrical pulses. Since many neighbouring neurons fire in synchronised bursts, they create a current that generates an incredibly weak magnetic field that reaches just outside the skull. The magnetic field generated outside the skull is about 100 million times weaker than the Earth’s magnetic field. As a result, MEG scanners are placed inside a special magnetically shielded room that blocks out all other magnetic fields. 
+
+The SQUIDs are made from tiny rings of niobium – a naturally occurring element, with two microscopic gaps of insulating material cut into them called Josephson Junctions. These rings are submerged in vats of liquid helium to drop their temperature to just a few degrees above absolute zero, causing the niobium to behave as a superconductor with no electrical resistance. Thanks to quantum mechanics, electrons in the ring can pair up, forming `Cooper pairs' and physically tunnel through the insulating barrier, allowing a current to flow. When the brain's magnetic field enters the SQUID loop, it attempts to alter the flux inside the ring, inducing a counter current in the SQUID. As the counter current pulses through the insulating material, quantum interference creates a measurable change in voltage across the device that can be used to map the brain. 
+
+This SQUID-MEG machine relies on large, supercooled components, forcing the patient to sit rigidly still in an uncomfortable position -- which can be impossible for people with neurological movement disorders. However, advancements in quantum technology have introduced a solution to this problem. Scientists have developed a new class of quantum sensors known as optically pumped magnetometers (OPMs), which are at the cutting edge of neuroimaging \citep{fairbairn2025}.
+
+\vspace{0.4cm}
+\begin{center}
+    \includegraphics[width=\linewidth]{HELMET.jpg}
+  \captionof{figure}{\textbf{Wearable Technology} is the future as OPM-MEG sensors are being woven into lightweight helmets providing improved comfort for sensitive individuals \citep{nottingham2021}. \newline (Courtesy: Cerca Magnetics)}
+\end{center}
+
+Unlike the SQUID-MEGs that rely on bulky, supercooled components, OPM-MEGs replace all of that heavy cryogenic plumbing with miniature, specialised lasers, packing the sensor into a device about the size of a Lego brick \citep{li2025}. Inside an OPM is a small gas cell filled with Helium-4. A specialised, low-power laser is fired through this gas cell, which ``optically pumps'' the atoms in the Helium-4. In quantum-physics terms, the laser forces the electrons in these atoms to align their quantum spins in the same direction. As long as the electrons remain perfectly aligned, the gas becomes mostly transparent to the specialised laser, and the laser light passes through the gas. When a cluster of neurons in the brain fires, the faint magnetic field passes through the OPM sensor and interacts with the perfectly aligned gas atoms. The brain's magnetic force causes the spinning electrons to ``wobble'' off their axis (a phenomenon called Larmor precession). As the electrons wobble out of alignment, the gas suddenly becomes less transparent to the laser beam. A photodetector sitting on the far side of the gas cell measures exactly how much laser light is getting blocked. The amount of dimming in the laser light is directly proportional to the strength of the brain's magnetic field, allowing the OPM to accurately map the electrical firing of the brain \citep{tierney2023}. Because these devices can be miniaturised, they can be woven into a lightweight, flexible helmet. A patient wearing an OPM-MEG device is free to move, speak, and interact naturally with their surroundings during a scan. This completely removes the physical and psychological barriers of traditional brain imaging and turns rigid laboratory neuroscience into a patient-friendly diagnostic, proving that quantum innovation can pave the way for less traumatic interventions that are accessible to everyone.
+
+\section*{Securing Your Information}
+Advancements in quantum computing pose a severe risk to individual privacy and global security. Sharing encrypted information online relies on keys. Keys are strings of information, typically numbers, that allow data to be encrypted and decrypted. Most online systems use the Rivest-Shamir-Adleman (RSA) cryptosystem. This system uses pairs of asymmetric keys – one key to encrypt and the other to decrypt – based on the difficulty of factoring the product of large prime numbers. One of the keys in the RSA system consists of two long prime numbers, each over 300 digits or 1024 bits long. This key is kept secret and is known as the private key. The other key is simply the product of those two numbers, forming a very long number of over 600 digits or 2048 bits. This key is shared online and is known as the public key. If someone wants to send encrypted data, they use the recipient's public key to encrypt it. The recipient then uses their private key to decrypt the data.
+
+It is very easy to produce a pair of public and private keys, just multiply two such numbers together. Reverse-engineering the process and factorising the large 600-digit number, to find the private decryption key, is exceedingly time-consuming and considered almost impossible. A regular supercomputer would take around three hundred billion years to factor the current RSA-2048 encryption. However, current theorised quantum computers are predicted to break RSA-2048 encryption in as little as eight hours \citep{gidney2021}. This poses a massive threat to current security and banking systems. Currently, a malicious party can steal critical encrypted data and store it, waiting for the quantum computer revolution to gain access to it. This is known as ``Store Now, Decrypt Later'' or SNDL \citep{adeola2025}. This has led governments to implement legislation, such as the 2025 National Quantum Cybersecurity Migration Strategy Act in the United States, forcing the development of stronger cryptosystems, immune to quantum computers. However, this still leaves the encryption methods susceptible to any undiscovered flaw in the mathematics.
+
+A simple, unbreakable way of encrypting data is using a random symmetric key - one key for both encryption and decryption – and discarding it after use. This means, as long as the key is truly random, no one can decode the encrypted data except someone in possession of the key. The system is known as the one-time pad (OTP). Trying to guess the key would be of little use, since it would be identical to guessing the contents of the encryption. The only potential issue arises with the secure distribution of keys. This is solved using quantum mechanics.
+
+Quantum key distribution (QKD), or sometimes referred to as quantum cryptography, uses fundamental laws of nature to securely distribute encryption and decryption keys. It uses the polarisation of photons – the same process found in polarising sunglasses – to encode a key into light. The simplest method of QKD is called the BB84 protocol, named after its creators Charles Bennett and Gilles Brassard in 1984 \citep{bennett1984}. Each photon – particle of light – is polarised into one of two perpendicular states, and the binary attribute of a one or zero is attached to each. if a detector is set up to match these polarisation angles, the desired polarisation will be measured correctly one hundred per cent of the time. 
+
+\vspace{0.4cm}
+\begin{center}
+    \includegraphics[width=\linewidth]{QKD.jpg}
+  \captionof{figure}{\textbf{Quantum Laboratories} are currently developing QKD into a feasible cryptography method. \newline (Courtesy: Joesph Ho)}
+\end{center}
+
+Let’s consider Alice and Bob. Alice needs to send an encryption key to Bob and set up her emitter. For each photon, she changes the angle of her emitter, randomly, to a set of pre-defined orientations. Bob receives these photons using his detector, which he also randomly aligns to the pre-defined orientations. Alice and Bob then publicly share which orientations they used to emit and detect the photons, and compare the setups that match (not the information transferred by the photons, only the orientations). For the matching setups, Bob will have received the correct information with certainty, and they use these as the key. 
+
+Now, introduce Charles, a malicious eavesdropper, who sets up his own detector somewhere between Alice and Bob. At this point, he doesn’t know the orientations of Alice’s emitter and will inevitably measure one of the photons in the incorrect orientation. This measurement forces the photon to change its polarisation from the one Alice intended – a fundamental law in quantum mechanics. When Bob then detects this photon, it will differ in polarisation from Alice's. To detect an eavesdropper, Alice and Bob compare selected parts of the key. If there is a difference, they discard the key and try again. If there is no difference, they use the key, knowing that they are the only ones in the universe who know what it is. Charles could try to recreate the polarisation of Alice’s photon, but this is also forbidden by quantum mechanics – the no-cloning principle \citep{adukyere2022}. This creates an encryption method that is only breakable by breaking the physical laws of nature, which is impossible.
+
+While QKD is unbreakable in theory, this is only if the supporting hardware is perfect. If there is a fault or imperfection, large amounts of the key could be read without either party being aware \citep{cowper2020}. This could lead to large sections of highly classified documents being made public. It is this drawback that limits the application of QKD. The hardware requires a lot of development and changes to current infrastructure to be suitable for use. This ultimately costs a lot of money \citep{young2024} and could further the technological divide between nations. This raises ethical concerns regarding who has access to private online networks and who doesn’t \citep{balarabe2025}. 
+    
+\section*{The Quantum Future}
+From abstract mathematical ideas to the physical infrastructure of 21st-century science, quantum physics is advancing rapidly. The future will be characterised by a major shift in how we measure, navigate, and secure our planet over the course of the next ten years, not just by faster computers. This change is being driven by shifting focus, from producing the transistors and lasers that underpin the modern internet, to technology motivated by quantum phenomena like superposition and entanglement. This new era promises to tackle some of the most important global issues, including building resilient infrastructure and inclusive, sustainable cities.
+
+The creation of hybrid quantum accelerometer triads \citep{templier2022} is one of the most direct real-world uses for quantum sensing. Global navigation is dominated by GPS and satellite-based augmentation systems. However, these signals are susceptible to physical hurdles, such as underground tunnels, solar flares, and signal jamming. Atom interferometry \citep{bongs2019}, in which lasers chill atoms to almost absolute zero to produce matter waves that are incredibly sensitive to movement, is the future of navigation. These sensors function completely independently of external satellites by tracking the full acceleration vector using three orthogonal atom interferometer measurements in conjunction with classical triads. This innovation provides a 50-fold increase in stability \citep{templier2022} compared to traditional accelerometers, enabling month-long periods of highly accurate navigation for autonomous cars and even deep-sea vessels. By making it possible to safely implement self-navigating public transport and logistics networks that are resistant to signal loss or cyber intrusion, such developments directly contribute to the UN objective of sustainable cities. 
+
+Quantum technology has just as much potential in tackling climate change. Quantum sensors are thought to be able to measure temperature, air quality, and atmospheric pressure with a level of accuracy much greater than what is presently feasible. Quantum Air Monitoring \citep{dutta2025} systems that use entangled sensor networks and integrated quantum photonics will make it possible to find small amounts of pollutants and greenhouse gases in real time. These technologies will give policymakers the high-quality data they need to make targeted changes.
+
+However, the technology quickly enters a complicated and developing legal and institutional environment as we move from the lab to the market, such as the huge growth in quantum-related patent applications \citep{wolfe2025}. In the last 10 years, corporations have tried to protect the groundwork for future quantum industries, but the abstract nature of quantum algorithms and technology makes intellectual property rights \citep{wolfe2025} a difficult topic to approach. Patent offices have had a hard time deciding if an invention based on such an implicit topic as `quantum' is indeed eligible for protection. To deal with this, global patent standards are changing to set clearer guidelines in protecting inventions that use both software and hardware \citep{wolfe2025}. For industrial innovation, this legal clarity is very important since it gives corporations the confidence they need to spend billions of dollars on developing the quantum infrastructure of the future.
+\newline
+\indent
+Beyond the legal and technical obstacles, global equity and a new strategy for specialised education are essential to a transition into a quantum future. The quantum divide \citep{sivakumaran2024}, in which just a few wealthy countries have the infrastructure required to engage in this new economy, is becoming more likely as these technologies are essential to both economic growth and national security. International quantum diplomacy \citep{sivakumaran2024} and cooperative frameworks supported by agencies such as UNESCO that guarantee the Global South has access to sensors for medical diagnostics and climate monitoring are necessary to close this gap. Additionally, incorporating quantum literacy \citep{sivakumaran2024} into more general computer science and engineering curricula is necessary to prepare the next generation. We can guarantee that the quantum future serves as an instrument for worldwide sustainable development that is advantageous to all people by promoting an inclusive and multidisciplinary framework.
+
+\section*{Conclusion}
+The true measure of quantum mechanics lies not in its complexity, but in what it can ultimately achieve for humanity. The quantum divide may be a bigger issue than originally anticipated. With current world news centred around U.S. President Donald Trump’s oil plan in Venezuela \citep{aljazeera2026, bbcnews2026, bloomberg2026}, it is not difficult to see what might follow the introduction of inverse seismometers to hydrocarbon exploration. If only the richest nations gain access to this technology, a wealth gap of unseen proportions would embed itself into the very fabric of our society. 
+
+We are, however, already in the midst of developing protocols to avoid this path. The Open Quantum Institute are actively working to ensure that quantum breakthroughs are directed toward sustainable development and accessibility globally. Their first of four goals is to `accelerate the achievements of the United Nations’ Sustainable Development Goals' \citep{oqi2024}. This is directly on par with the initiatives laid out at the beginning of this article, and with their second goal being to provide `global, inclusive and equitable access to a pool of public and private quantum computers and simulators via the cloud', it is clear that they are the guardians that will stop the malpractice of this technology from ever surfacing. They will achieve this by working alongside Geneva Science and Diplomacy Anticipator (GESDA) to `mitigate the quantum divide' \citep{yiannouli2026} as was mentioned at the closing ceremony of the International Year of Quantum Science and Technology (IYQ) last year.
+
+The transition into a Quantum era comes with an inherent duality. The very same technology that provides unbreakable data communications introduces the dilemma of impenetrable networks that could shield malicious activity from lawful oversight. The potentially life-saving accessibility of new neuro-imaging technologies is at risk of being monopolised, creating an economic barrier and making neuro-imaging more inaccessible than before. The incredibly fast quantum computers that can simulate complex systems of molecules and innovate new materials require extensive amounts of energy to run, and so must be closely monitored in order not to compromise affordable and clean energy targets. Quantum technology comes with risks and ethical responsibilities. However, correctly implementing quantum technology to boost healthcare, stabilise the failing environment and provide stronger global security will be one of humanity's superpowers in building lasting peace, and a strong frontier towards becoming a Type I civilisation. 
+
+\section*{Acknowledgement}
+We would like to give special thanks to Joseph Ho from Heriot-Watt University for the use of the fantastic image of the quantum laboratory. We would also like to give thanks to Cerca Magnetics for use of their image of a very comfortable-looking OPM-MEG wearable helmet and to Jane Icke from the University of Nottingham for providing the up-to-date image. 
+
+\begin{thebibliography}{}
+\setlength{\emergencystretch}{3em} 
+
+\bibitem[Adeola and Charles(2025)]{adeola2025}
+Adeola, Y. and Charles, E. (2025) 'Addressing the quantum cybersecurity challenge: the "harvest now, decrypt later" threat', \textit{ResearchGate}. Available at: \url{https://www.researchgate.net/publication/390175220_Addressing_the_Quantum_Cybersecurity_Challenge_The_Harvest_Now_Decrypt_Later_Threat} (Accessed: 5 March 2026).
+
+\bibitem[Adu-Kyere et al.(2022)]{adukyere2022}
+Adu-Kyere, A., Nigussie, E. and Isoaho, J. (2022) 'Quantum key distribution: modelling and simulation through BB84 protocol using Python3', \textit{Sensors}, 22(16), p. 6284. Available at: \url{https://doi.org/10.3390/s22166284} (Accessed: 5 March 2026).
+
+\bibitem[Al Jazeera(2026)]{aljazeera2026}
+Al Jazeera (2026) ‘Trump says US has received 80m barrels of Venezuelan oil; 3rd tanker seized’, \textit{Al Jazeera}, 25 February. Available at: \url{https://www.aljazeera.com/news/2026/2/25/trump-says-us-has-received-80m-barrels-of-venezuelan-oil-3rd-tanker-seized} (Accessed: 4 March 2026).
+
+\bibitem[Balarabe(2025)]{balarabe2025}
+Balarabe, K. (2025) 'Quantum computing and the law: navigating the legal implications of a quantum leap', \textit{European Journal of Risk Regulation}, 16(2), pp. 794–813. Available at: \url{https://doi.org/10.1017/err.2025.8} (Accessed: 5 March 2026).
+
+\bibitem[BBC News(2026)]{bbcnews2026}
+BBC News (2026) ‘Trump eyes Venezuela visit – but obstacles to his oil plan remain’, \textit{BBC News}, 9 January. Available at: \url{https://www.bbc.co.uk/news/articles/c4gjx1j1nkjo} (Accessed: 4 March 2026).
+
+\bibitem[Benedicto-Rodríguez et al.(2025)]{benedicto2025}
+Benedicto-Rodríguez, G., Zorrilla-Muñoz, V., Garcia-Aracil, N., Fernandez, E. and Ferrández, J.M. (2025) 'Understanding technology perception in autism with separate analyses for anxiety and depression using quantum circuit simulation approach', \textit{Technologies}, 13(4), p. 165. Available at: \url{https://doi.org/10.3390/technologies13040165} (Accessed: 25 February 2026).
+
+\bibitem[Bennett and Brassard(1984)]{bennett1984}
+Bennett, C.H. and Brassard, G. (1984) 'Quantum cryptography: Public key distribution and coin tossing', \textit{Proceedings of IEEE International Conference on Computers, Systems and Signal Processing}, Bangalore, India, pp. 175–179.
+
+\bibitem[Bloomberg News(2026)]{bloomberg2026}
+Bloomberg News (2026) 'Trump sends Interior Secretary to Venezuela to push oil, mining', \textit{Bloomberg}, 4 March. Available at: \url{https://www.bloomberg.com/news/articles/2026-03-04/trump-sends-interior-secretary-to-venezuela-to-push-oil-mining} (Accessed: 4 March 2026).
+
+\bibitem[Bongs et al.(2019)]{bongs2019}
+Bongs, K., Holynski, M., Vovrosh, J., Bouyer, P., Condon, G., Rasel, E., Schubert, C., Schleich, W.P. and Roura, A. (2019) 'Taking atom interferometric quantum sensors from the laboratory to real-world applications', \textit{Nature Reviews Physics}, 1(12), pp. 731–739. Available at: \url{https://doi.org/10.1038/s42254-019-0117-4} (Accessed: 19 February 2026).
+
+\bibitem[Cerezo et al.(2023)]{cerezo2023}
+Cerezo, M., Verdon, G., Huang, H.Y., Cincio, L. and Coles, P.J. (2023) 'Challenges and opportunities in quantum machine learning', \textit{arXiv}. Available at: \url{https://doi.org/10.48550/arXiv.2306.11727} (Accessed: 1 March 2026).
+
+\bibitem[Cowper et al.(2020)]{cowper2020}
+Cowper, N., Shaw, H. and Thayer, D. (2020) 'Chaotic quantum key distribution', \textit{Cryptography}, 4(3), p. 24. Available at: \url{https://doi.org/10.3390/cryptography4030024} (Accessed: 5 March 2026).
+
+\bibitem[Dutta et al.(2025)]{dutta2025}
+Dutta, T., Safinezhad, A., Zhuldybina, M., Garro, I.L., Velázquez-González, J.S., Sharma, A.K., Ung, B. and Mishra, S.K. (2025) 'Advances in integrated quantum photonics for quantum sensing and communication', \textit{Journal of Materials Chemistry C}, 13(1), pp. 115–130. Available at: \url{https://doi.org/10.1039/D4TC05290K} (Accessed: 19 February 2026).
+
+\bibitem[Fairbairn et al.(2025)]{fairbairn2025}
+Fairbairn, R., Sharma, O., Forsythe, I., Williams, O., Green, E. and Mkwashi, A. (2025) \textit{Emerging applications of quantum sensing technology in healthcare}. Newcastle upon Tyne: NIHR Innovation Observatory. Available at: \url{https://io.nihr.ac.uk/wp-content/uploads/2025/03/NIHR-IO-Quantum-Sensing-Technology-Report_Jan-2025.pdf} (Accessed: 25 February 2026).
+
+\bibitem[Gidney and Ekerå(2021)]{gidney2021}
+Gidney, C. and Ekerå, M. (2021) 'How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits', \textit{Quantum}, 5, p. 433. Available at: \url{https://doi.org/10.22331/q-2021-04-15-433} (Accessed: 5 March 2026).
+
+\bibitem[Hecht et al.(2025)]{hecht2025}
+Hecht, M.O., Saurav, K., Vlachos, E., Lidar, D.A. and Levenson-Falk, E.M. (2025) 'Beating the Ramsey limit on sensing with deterministic qubit control', \textit{Nature Communications}, 16(1), p. 863. Available at: \url{https://doi.org/10.1038/s41467-025-58947-4} (Accessed: 19 February 2026).
+
+\bibitem[Kardashev(1964)]{kardashev1964}
+Kardashev, N.S. (1964) 'Transmission of information by extraterrestrial civilizations', \textit{Soviet Astronomy}, 8(2), pp. 217–221.
+
+\bibitem[Leclerc et al.(2023)]{leclerc2023}
+Leclerc, L., et al. (2023) 'Financial risk management on a neutral atom quantum processor', \textit{Physical Review Research}, 5(4), p. 043117. Available at: \url{https://link.aps.org/doi/10.1103/PhysRevResearch.5.043117} (Accessed: 19 February 2026).
+
+\bibitem[Li et al.(2025)]{li2025}
+Li, X., Zhang, Y., Wang, S. and Chen, L. (2025) 'Quantum-enhanced deep learning for genomic sequence analysis', \textit{bioRxiv}. Available at: \url{https://doi.org/10.1101/2025.04.04.647154} (Accessed: 1 March 2026).
+
+\bibitem[Open Quantum Institute(2024)]{oqi2024}
+Open Quantum Institute (2024) \textit{Open Quantum Institute}. Available at: \url{https://open-quantum-institute.cern/} (Accessed: 4 March 2026).
+
+\bibitem[Savoie(2022)]{savoie2022}
+Savoie, D. (2022) \textit{Development of an atom interferometry based sensor for navigation and geophysics}. PhD Thesis. Université PSL. Available at: \url{https://theses.hal.science/tel-03579666/document} (Accessed: 1 March 2026).
+
+\bibitem[Sivakumaran(2024)]{sivakumaran2024}
+Sivakumaran, V. (2024) ‘Mapping the global quantum technology landscape: Policy, science, and the race for quantum supremacy’, \textit{arXiv}. Available at: \url{https://arxiv.org/abs/2403.08033} (Accessed: 25 February 2026).
+
+\bibitem[Tait et al.(2025)]{tait2025}
+Tait, P., Graham, L., Vitório, R., Watermeyer, T., Timm, E.C., O'Keefe, J., Stuart, S. and Morris, R. (2025) 'Neuroimaging and cognitive correlates of postural control in Parkinson's disease: a systematic review', \textit{Journal of NeuroEngineering and Rehabilitation}, 22(1), p. 24. Available at: \url{https://doi.org/10.1186/s12984-024-01539-y} (Accessed: 25 February 2026).
+
+\bibitem[Templier et al.(2022)]{templier2022}
+Templier, S., Barrett, B., Chichet, L., Sidorenkov, N., Landragin, A. and Battelier, B. (2022) 'Tracking the vector acceleration with a hybrid quantum accelerometer triad', \textit{Science Advances}, 8(42), p. eadd3854. Available at: \url{https://doi.org/10.1126/sciadv.add3854} (Accessed: 19 February 2026).
+
+\bibitem[Tierney et al.(2023)]{tierney2023}
+Tierney, T.M., et al. (2023) 'The emergence of a new functional neuroimaging paradigm based on optically pumped magnetometers', \textit{eNeuro}, 10(12), p. ENEURO.0222-23.2023. Available at: \url{https://doi.org/10.1523/ENEURO.0222-23.2023} (Accessed: 1 March 2026).
+
+\bibitem[University of Nottingham(2021)]{nottingham2021}
+University of Nottingham (2021) 'Children with epilepsy to benefit from wearable brain scanner', \textit{University of Nottingham}, 30 September. Available at: \url{https://www.nottingham.ac.uk/news/children-with-epilepsy-to-benefit-from-wearable-brain-scanner} (Accessed: 5 March 2026).
+
+\bibitem[Wolfe(2025)]{wolfe2025}
+Wolfe, J. (2025) 'Patenting quantum computing: Challenges, trends, and future prospects', \textit{DLA Piper}, 14 April. Available at: \url{https://www.dlapiper.com/en-gb/insights/publications/intellectual-property-news/2025/patenting-quantum-computing-challenges-trends-and-future-prospects} (Accessed: 19 February 2026).
+
+\bibitem[Yiannouli(2026)]{yiannouli2026}
+Yiannouli, A. (2026) 'From IYQ to Global Quantum Initiative: OQI's role in shaping an inclusive and responsible quantum future', \textit{Open Quantum Institute}, 24 February. Available at: \url{https://open-quantum-institute.cern/from-iyq-to-global-quantum-initiative-oqis-role-in-shaping-an-inclusive-and-responsible-quantum-future/} (Accessed: 4 March 2026).
+
+\bibitem[Young et al.(2024)]{young2024}
+Young, S., Brooks, C. and Pridmore, J. (2024) 'Societal implications of quantum technologies through a technocriticism of quantum key distribution', \textit{First Monday}, 29(3). Available at: \url{https://doi.org/10.5210/fm.v29i3.13571} (Accessed: 5 March 2026).
+
+\end{thebibliography}
+
+\end{multicols}
+\end{document}
